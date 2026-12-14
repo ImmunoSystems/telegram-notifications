@@ -1,5 +1,7 @@
 # Telegram Notifications for Bash
 
+Archived: This repository has been incorporated into ImmunoSystems/Bash-Tools, under Notifications/Telegram. Further development will take place there.
+
 A simple and reusable Telegram notification system for Bash scripts, compatible with Linux and Windows Subsystem for Linux (WSL).
 
 This project provides an interactive setup script that configures a Telegram Bot and installs a reusable Bash function to send automated notifications directly to your Telegram account or group.
